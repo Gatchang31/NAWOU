@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f8f5fa;
+    text-align: center;
+}
+
+nav {
+    background: #51246f;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2,
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+
+header {
+    background: linear-gradient(#0006, #0006),
+        url("women.jpg.png") center/cover;
+    color: white;
+    padding: 120px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+section {
+    padding: 40px 20px;
+}
+
+.btn,
+button {
+    background: #e2b43c;
+    padding: 12px 20px;
+    border: none;
+    text-decoration: none;
+    color: rgb(50, 207, 2);
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+input,
+textarea {
+    display: block;
+    width: 80%;
+    padding: 12px;
+    margin: 12px auto;
+}
+
+footer {
+    background: #6e01b8;
+    color: white;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    nav {
+        flex-direction: column;
+    }
+}
+
+/* Contact form design */
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+textarea {
+    height: 120px;
+}
+
+input,
+textarea {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 12px;
+    width: 80%;
+    margin: 10px auto;
+    display: block;
+}
+
+button {
+    background: #51246f;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
